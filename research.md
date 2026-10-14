@@ -7,9 +7,9 @@ title: Research
 
 ### Labor Demand for Digital Skills in Post-2022 Ukraine : Evidence from Online Job Vacancy Data
 - **Authors**: Yurii Kleban and Britta Rude
-- **Publication**: Forthcoming in Economic Modelling
+- **Publication**: Economic Modelling
 - **Year**: 2026
-- **Link**: [Working Paper](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099416309142637653)
+- **Link**: [Final Published Paper](https://www.sciencedirect.com/science/article/pii/S026499932600372X) [Working Paper](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099416309142637653)
 
 ### Middle-run Impacts of Comprehensive Early Childhood Interventions: Evidence from a Pioneer Program in Chile
 - **Authors**: Britta Rude
